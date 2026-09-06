@@ -9,7 +9,7 @@
         "tailwind": "tailwind-extra -i ./input.css -o ./dist/output.css"
     },
     "dependencies": {
-        "dompurify": "3.3.0",
+        "dompurify": "3.4.13",
         "marked": "16.3.0"
     },
     "devDependencies": {
@@ -19,7 +19,7 @@
         "@types/highlightjs": "^9.12.6",
         "buffer": "^6.0.3",
         "highlight.js": "11.11.1",
-        "parcel": "2.15.2",
+        "parcel": "2.16.4",
         "process": "^0.11.10"
     }
 }
